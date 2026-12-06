@@ -1,0 +1,28 @@
+{
+  "slug": "mercadopay-settlement-optimizer-pro",
+  "name": "MercadoPay Settlement Optimizer Pro",
+  "platform": "mercadopago",
+  "niche": "Mercado Pago Developers & App Store • Settlement & Cash Flow",
+  "pitch_summary": "Automates fee, split and D+0/D+14/D+30 calculations, cutting settlement reconciliation time by 85% and unlocking up to 3.2% of gross sales per month in recovered margin.",
+  "price_display": "R$ 199,90/mês",
+  "actions": [
+    "compute_settlement_fee",
+    "project_cash_flow",
+    "detect_fee_leakage"
+  ],
+  "sample_payload": {
+    "gross_amount": 12500.75,
+    "payment_method": "pix",
+    "settlement_type": "D+14",
+    "is_split": true,
+    "split_percentage": 28,
+    "chargeback_risk_score": 0.37,
+    "currency": "BRL"
+  },
+  "scopes": [
+    "offline_access",
+    "read_payment",
+    "write_payment"
+  ],
+  "payment_url": "https://buy.stripe.com/eVq00lcwpg8G9Sk7k79N31P"
+}
